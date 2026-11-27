@@ -1,6 +1,6 @@
 [package]
 name = "pgrx-catalog"
-version = "0.4.1"
+version = "0.5.0"
 edition = "2024"
 description = "An out-of-tree version of pgrx catalog safe bindings"
 documentation = "https://docs.rs/pgrx-catalog"
@@ -10,13 +10,11 @@ license = "MIT"
 include = ["src"]
 
 [package.metadata.docs.rs]
-features = ["pg14"]
+features = ["pg15"]
 targets = ["x86_64-unknown-linux-gnu"]
 
 [features]
 default = []
-pg13 = ["pgrx/pg13"]
-pg14 = ["pgrx/pg14"]
 pg15 = ["pgrx/pg15"]
 pg16 = ["pgrx/pg16"]
 pg17 = ["pgrx/pg17"]
@@ -24,5 +22,5 @@ pg18 = ["pgrx/pg18"]
 pg19 = ["pgrx/pg19"]
 
 [dependencies]
-pgrx = { version = ">=0.19, <0.20", default-features = false }
+pgrx = { version = ">=0.20, <0.21", default-features = false }
 paste = "1.0.15"

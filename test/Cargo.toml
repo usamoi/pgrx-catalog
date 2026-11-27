@@ -9,8 +9,6 @@ crate-type = ["cdylib"]
 
 [features]
 default = []
-pg13 = ["pgrx/pg13", "pgrx-tests/pg13"]
-pg14 = ["pgrx/pg14", "pgrx-tests/pg14"]
 pg15 = ["pgrx/pg15", "pgrx-tests/pg15"]
 pg16 = ["pgrx/pg16", "pgrx-tests/pg16"]
 pg17 = ["pgrx/pg17", "pgrx-tests/pg17"]
@@ -19,8 +17,8 @@ pg19 = ["pgrx/pg19", "pgrx-tests/pg19"]
 pg_test = []
 
 [dependencies]
-pgrx = ">=0.19, <0.20"
+pgrx = ">=0.20, <0.21"
 pgrx-catalog = { path = "../" }
 
 [dev-dependencies]
-pgrx-tests = ">=0.19, <0.20"
+pgrx-tests = ">=0.20, <0.21"
